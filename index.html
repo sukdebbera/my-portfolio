@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Sukdeb Bera's student portfolio: AI, computer science, digital services and digital entrepreneurship.">
+<meta name="theme-color" content="#0d2331">
+<title>Sukdeb Bera | Portfolio</title>
+<style>
+:root{--paper:#f8f8f3;--ink:#102832;--muted:#506268;--dark:#0d2331;--light:#e6f0eb;--green:#a9ea85;--teal:#216c63;--line:#dce2dc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #6cc75e;outline-offset:5px}h1,h2,h3,p{margin:0}button{font:inherit}
+.wrap{width:min(1120px,calc(100% - 72px));margin:auto}
+header{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:3}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.brand{display:flex;gap:12px;align-items:center;font-weight:750;letter-spacing:-.03em}
+.mark{width:40px;height:40px;border-radius:12px;background:var(--dark);color:var(--green);display:grid;place-items:center;font-size:16px;font-weight:750}
+nav{display:flex;gap:30px;align-items:center;font-size:14px;font-weight:600;color:var(--muted)}
+nav a:hover{color:var(--teal)}.menu{display:none}
+.hero{background:var(--dark);color:#fff;padding:76px 0 82px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:58px;align-items:center}
+.eyebrow{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:650;letter-spacing:.13em;font-size:12px;text-transform:uppercase;color:var(--teal);margin-bottom:18px}
+.hero .eyebrow{color:var(--green)}h1{font-size:clamp(3.2rem,6.3vw,6rem);line-height:1;letter-spacing:-.065em;font-weight:760;max-width:650px}
+.hero h1 span{color:var(--green)}
+.lead{font-size:18px;line-height:1.7;color:#c2d2d6;max-width:540px;margin-top:24px}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:33px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:9px;font-size:14px;font-weight:700;background:var(--green);color:var(--dark);border:1px solid var(--green);transition:transform .18s,background .18s}.btn:hover{transform:translateY(-2px);background:#c8f3ac}.btn.secondary{background:transparent;color:#fff;border-color:#617480}.btn.secondary:hover{background:#203b49}
+.identity{position:relative;min-height:355px;display:grid;place-items:center;border:1px solid #37505b;border-radius:26px;background:radial-gradient(circle at 30% 20%,#244b4b,transparent 50%),linear-gradient(135deg,#173b43,#102831 65%);overflow:hidden;isolation:isolate}
+.identity::before,.identity::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 39px,#a9ea850b 40px 41px);z-index:-1}.identity::after{transform:rotate(90deg);background:repeating-linear-gradient(90deg,transparent 0 39px,#a9ea850b 40px 41px)}
+.ring{width:min(228px,66%);aspect-ratio:1;border:1px solid #7da28b;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 0 25px #a9ea8509,0 0 0 52px #a9ea8505;}
+.monogram{font-weight:750;font-size:clamp(68px,10vw,108px);letter-spacing:-.12em;margin-left:-.1em;color:var(--green);line-height:1}
+.identity .tag{position:absolute;bottom:18px;left:22px;color:#c7d8d5;font-size:13px;font-weight:650}
+section{padding:72px 0;scroll-margin-top:30px}
+.intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:52px;align-items:start}
+h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.047em;line-height:1.13}h3{font-size:19px;line-height:1.35;letter-spacing:-.02em}
+.about-copy{font-size:18px;color:var(--muted);line-height:1.8}
+.about-copy p+p{margin-top:14px}
+.skills{border-top:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:30px}
+.section-head>p{max-width:380px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--white);padding:25px 24px;border:1px solid var(--line);border-radius:15px;min-height:165px}.card h3{margin-bottom:10px}.card p{font-size:15px;color:var(--muted)}
+.card-icon{display:inline-grid;place-items:center;min-width:42px;height:42px;padding:0 9px;border-radius:10px;background:#edf5e9;color:var(--teal);font:700 15px ui-monospace,monospace;margin-bottom:20px}
+.experience{background:#e9f0ea}
+.exp-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:32px;align-items:center}
+.exp-box{background:#fff;border-radius:18px;padding:32px;border:1px solid #d6dfd7}
+.exp-box p{margin-top:12px;color:var(--muted)}
+.exp-box ul{padding-left:20px;margin-bottom:0;color:var(--muted)}.exp-box li{margin:8px 0}
+.vision{padding:72px 0}
+.vision-card{background:var(--dark);color:#fff;border-radius:24px;padding:44px;display:grid;grid-template-columns:1fr 1.1fr;gap:38px;align-items:center}
+.vision-card .eyebrow{color:var(--green)}.vision-card p{color:#d3e2df;font-size:17px}
+footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:14px}
+.footer{display:flex;align-items:center;justify-content:space-between;gap:12px}.footer a{font-weight:650;color:var(--teal)}
+@media(max-width:780px){.wrap{width:calc(100% - 36px)}.nav{height:66px}.menu{display:block;border:1px solid var(--line);color:var(--ink);background:transparent;border-radius:8px;padding:6px 12px;font-weight:650;cursor:pointer}nav{display:none;position:absolute;top:66px;left:0;right:0;padding:16px 18px 20px;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:4px}nav.open{display:flex}nav a{padding:12px 10px}.hero{padding:54px 0}.hero-grid,.intro,.exp-grid,.vision-card{grid-template-columns:1fr;gap:24px}.hero-grid{gap:32px}.identity{min-height:265px}.ring{width:170px}.lead{font-size:16px}.section-head{display:block}.section-head>p{margin-top:12px}.cards{grid-template-columns:repeat(2,1fr)}section,.vision{padding:48px 0}.vision-card{padding:30px}.about-copy{font-size:16px}}
+@media(max-width:430px){.cards{grid-template-columns:1fr}h1{font-size:3.4rem}.card{min-height:0}.footer{align-items:flex-start}.exp-box{padding:24px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{header,footer .top,.actions{display:none}.hero,.vision-card{background:white;color:var(--ink)}.hero h1 span,.hero .eyebrow,.vision-card .eyebrow{color:var(--teal)}.hero .lead,.vision-card p{color:var(--muted)}.identity{display:none}.hero-grid{display:block}.wrap{width:100%}section,.hero{padding:20px 0}.card,.exp-box{break-inside:avoid}}
+</style>
+</head>
+<body id="top">
+<header>
+<div class="wrap nav">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true">SB</span><span>Sukdeb Bera</span></a>
+<button class="menu" aria-expanded="false" aria-controls="primary-nav" type="button">Menu</button>
+<nav id="primary-nav" aria-label="Main navigation">
+<a href="#about">About</a><a href="#skills">Skills &amp; Interests</a><a href="#experience">Experience</a><a href="#vision">Vision</a>
+</nav>
+</div>
+</header>
+<main>
+<div class="hero">
+<div class="wrap hero-grid">
+<div>
+<p class="eyebrow">Student &amp; technology enthusiast</p>
+<h1>Hi, I’m<br>Sukdeb <span>Bera.</span></h1>
+<p class="lead">Exploring artificial intelligence, computer science and digital services to create useful solutions for everyday life.</p>
+<div class="actions"><a class="btn" href="#skills">Explore my interests <span aria-hidden="true">&nbsp;↗</span></a><a class="btn secondary" href="#vision">My future vision</a></div>
+</div>
+<div class="identity" role="img" aria-label="Sukdeb Bera initials SB">
+<div class="ring"><span class="monogram">SB</span></div>
+<span class="tag">Learning. Creating. Innovating.</span>
+</div>
+</div>
+</div>
+<section id="about">
+<div class="wrap intro">
+<div><p class="eyebrow">About me</p><h2>Learning to build with technology.</h2></div>
+<div class="about-copy"><p>I am a student with an interest in artificial intelligence, computer science and digital entrepreneurship. My exposure to CSC-related digital work has inspired me to explore how technology can make digital services more accessible and useful.</p><p>I am interested in building my knowledge of web development, AI-assisted content creation and practical digital solutions.</p></div>
+</div>
+</section>
+<section class="skills" id="skills">
+<div class="wrap">
+<div class="section-head"><div><p class="eyebrow">Skills &amp; learning areas</p><h2>What I’m exploring</h2></div><p>Areas of interest, practical exposure and ongoing learning.</p></div>
+<div class="cards">
+<article class="card"><span class="card-icon" aria-hidden="true">AI</span><h3>Artificial Intelligence</h3><p>Exploring AI tools for creative work, productivity and digital solutions.</p></article>
+<article class="card"><span class="card-icon" aria-hidden="true">CS</span><h3>Computer Science</h3><p>Developing knowledge of computer fundamentals and basic coding.</p></article>
+<article class="card"><span class="card-icon" aria-hidden="true">CSC</span><h3>Digital Services</h3><p>Practical exposure to CSC-related work and online service workflows.</p></article>
+<article class="card"><span class="card-icon" aria-hidden="true">&lt;/&gt;</span><h3>Web Development</h3><p>Interested in learning to create accessible and useful websites.</p></article>
+<article class="card"><span class="card-icon" aria-hidden="true">✎</span><h3>Content Creation</h3><p>Exploring how AI-assisted tools can support digital content creation.</p></article>
+<article class="card"><span class="card-icon" aria-hidden="true">↗</span><h3>Digital Entrepreneurship</h3><p>Interested in using technology to develop helpful digital services.</p></article>
+</div>
+</div>
+</section>
+<section class="experience" id="experience">
+<div class="wrap exp-grid">
+<div><p class="eyebrow">Practical exposure</p><h2>Connecting technology with real needs.</h2></div>
+<article class="exp-box"><h3>CSC-related digital services</h3><p>Experience with Common Service Centre (CSC)-related work and online services.</p><ul><li>Exploring digital application and online service workflows.</li><li>Interested in using AI to improve the accessibility and efficiency of digital services.</li></ul></article>
+</div>
+</section>
+<section class="vision" id="vision">
+<div class="wrap vision-card">
+<div><p class="eyebrow">Future vision</p><h2>Build useful digital solutions.</h2></div>
+<p>My goal is to become a digital entrepreneur by combining artificial intelligence, computer technology and CSC-related experience to create accessible, helpful and innovative digital services.</p>
+</div>
+</section>
+</main>
+<footer><div class="wrap footer"><span>© Sukdeb Bera · Student portfolio</span><a class="top" href="#top">Back to top ↑</a></div></footer>
+<script>
+const menu = document.querySelector('.menu');
+const nav = document.querySelector('#primary-nav');
+function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu();});
+</script>
+</body>
+</html>
